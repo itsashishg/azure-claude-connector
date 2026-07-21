@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ado": {
+      "command": "bash",
+      "args": ["${CLAUDE_PLUGIN_ROOT:-.}/bin/ado-launch.sh"]
+    }
+  }
+}

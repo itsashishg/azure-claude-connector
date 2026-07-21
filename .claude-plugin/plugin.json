@@ -1,0 +1,10 @@
+{
+  "name": "azure-devops-context",
+  "version": "0.1.0",
+  "description": "Pull Azure DevOps work items, sprints, and PRs into Claude as actionable work briefs. Bundles the official Azure DevOps MCP server (browser sign-in) plus a skill that formats the output.",
+  "author": {
+    "name": "Ashish Gupta",
+    "email": "ashish.gupta@addverb.com"
+  },
+  "keywords": ["azure-devops", "ado", "work-items", "boards", "mcp"]
+}

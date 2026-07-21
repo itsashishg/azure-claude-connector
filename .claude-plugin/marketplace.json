@@ -1,0 +1,13 @@
+{
+  "name": "azure-claude-skill",
+  "owner": {
+    "name": "itsashishg"
+  },
+  "plugins": [
+    {
+      "name": "azure-devops-context",
+      "source": "./",
+      "description": "Azure DevOps work context (work items, sprints, PRs) as actionable briefs. Includes the ado MCP server + formatting skill."
+    }
+  ]
+}
